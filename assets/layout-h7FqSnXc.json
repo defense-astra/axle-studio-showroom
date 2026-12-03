@@ -1,0 +1,71 @@
+{
+  "version": "0.2.0",
+  "units": "m",
+  "frame": "Web Y up, -X vehicle front; invented exhibition module coordinates",
+  "cabin": {
+    "front": 0.14,
+    "rear": 4.085,
+    "half": 1.05,
+    "floor": 0.62,
+    "ceiling": 2.34
+  },
+  "door": {
+    "width": 1.78,
+    "length": 1.67,
+    "hingeX": 4.085,
+    "hingeY": 0.62
+  },
+  "seats": [
+    {
+      "id": "seat-a",
+      "x": 3.12,
+      "z": -0.77
+    },
+    {
+      "id": "seat-b",
+      "x": 1.96,
+      "z": 0.77
+    },
+    {
+      "id": "seat-c",
+      "x": 1.83,
+      "z": -0.77
+    },
+    {
+      "id": "seat-d",
+      "x": 3.25,
+      "z": 0.77
+    }
+  ],
+  "fixtures": [
+    {
+      "id": "rack",
+      "x": 0.47,
+      "z": -0.63,
+      "w": 0.46,
+      "d": 0.5,
+      "h": 1.27
+    },
+    {
+      "id": "desk",
+      "x": 0.58,
+      "z": 0.43,
+      "w": 0.64,
+      "d": 0.77,
+      "h": 0.77
+    },
+    {
+      "id": "storage",
+      "x": 1.07,
+      "z": -0.78,
+      "w": 0.5,
+      "d": 0.37,
+      "h": 0.74
+    }
+  ],
+  "limits": {
+    "radius": 0.2,
+    "standingEye": 1.6,
+    "seatedEye": 1.13
+  }
+}

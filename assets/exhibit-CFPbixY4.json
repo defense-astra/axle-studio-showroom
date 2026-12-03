@@ -1,0 +1,71 @@
+{
+  "version": "0.3.0",
+  "variant": "독일군 BOXER GTFz · 2011년 배치 사진 기준, 개별 차량의 A1 판정은 추정",
+  "note": "사진에서 보이는 외관과 작가가 설계한 전시 기구를 함께 수록한다. 아래 레벨은 시각 구현의 범위다.",
+  "visualLevels": {
+    "body": 3,
+    "wheels": 5,
+    "driver": 2,
+    "lamps": 4,
+    "mirrors": 4,
+    "module": 4,
+    "hatches": 3,
+    "roof": 2,
+    "top-unit": 2,
+    "ramp": 3,
+    "cabin": 3,
+    "desk": 3,
+    "monitor": 2,
+    "controls": 2,
+    "rack": 3,
+    "storage": 2,
+    "air": 2,
+    "window": 2,
+    "seat-a": 3,
+    "seat-b": 3,
+    "seat-c": 3,
+    "seat-d": 3
+  },
+  "groups": [
+    {
+      "id": "running",
+      "name": "현가 조립체",
+      "zone": "외부",
+      "location": "각 바퀴의 전시 장착부",
+      "use": "바퀴가 오르내릴 때 고정 브래킷, 코일, 캐리어와 댐퍼의 상대 운동을 살펴본다.",
+      "spec": "8곳에 각각 6개 기구 객체 · 수직 슬라이드 시연",
+      "confidence": "전시용 기구 설계 · 실차 부품 형식 미확인",
+      "level": 5
+    },
+    {
+      "id": "demo-drive",
+      "name": "구동축 시연물",
+      "zone": "외부",
+      "location": "차체 투과 보기의 전시 받침대",
+      "use": "표시띠가 있는 커플링과 고정 지지대의 상대 회전을 관찰한다.",
+      "spec": "커플링·지지대 2개 객체",
+      "confidence": "전시용 개념 형상",
+      "level": 5
+    },
+    {
+      "id": "demo-power",
+      "name": "동력 모듈 시연물",
+      "zone": "외부",
+      "location": "차체 내부의 전시 받침대",
+      "use": "절개된 교육용 전기모터의 케이싱, 팬과 회전자를 함께 본다.",
+      "spec": "시연 모터·회전자·팬·받침대 4개 객체",
+      "confidence": "전시용 전기모터 설계 · 실차 파워팩 세부 형상 미확인",
+      "level": 5
+    },
+    {
+      "id": "demo-cockpit",
+      "name": "전시 운전석",
+      "zone": "실내",
+      "location": "모델 내 독립 관람석",
+      "use": "계기판과 핸들 사이에 앉아 주행 시험장을 바라본다. 좌우 창틀과 측벽은 시선을 돌릴 때 함께 보인다.",
+      "spec": "좌석·페달·핸들·계기·창틀 · 관람자 시점 앵커 1개",
+      "confidence": "전시용 실내 설계 · 실차 시야 미확인",
+      "level": 3
+    }
+  ]
+}
